@@ -133,7 +133,7 @@
         category: "humidity",
         subcategory: "metrological-probes",
         desc: "Range: 0...100%rh / -40...60°C. Precision metrological probes.",
-        img: "/assets/images/MP100A-MP400A Metrological Probes.jpg"      
+        img: "/assets/images/MP100A-MP400A Metrological Probes.jpeg"      
       },
       {
         name: "HygroGen2 Humidity Calibrator",
